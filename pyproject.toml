@@ -1,0 +1,21 @@
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "marker-epub"
+version = "0.1.0"
+description = "A plugin for marker to generate EPUB files from PDFs"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "marker_epub"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+marker-pdf = "*"
+EbookLib = "^0.18"
+beautifulsoup4 = "^4.12.0"
+click = "^8.1.7"
+
+[tool.poetry.scripts]
+marker_epub = "marker_epub.cli:convert_to_epub"
